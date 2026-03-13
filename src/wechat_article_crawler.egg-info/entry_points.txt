@@ -1,0 +1,2 @@
+[console_scripts]
+wechat-crawler = wechat_crawler.cli:cli

@@ -1,0 +1,16 @@
+{
+  "output_dir": "wechat_articles",
+  "max_pages": 20,
+  "browser": {
+    "headless": false,
+    "viewport_width": 1920,
+    "viewport_height": 1080
+  },
+  "request": {
+    "timeout": 15,
+    "request_delay": 2
+  },
+  "cache": {
+    "login_cache_hours": 12
+  }
+}

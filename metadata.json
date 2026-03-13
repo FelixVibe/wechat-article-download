@@ -1,0 +1,7 @@
+{
+  "name": "wechat-spider",
+  "version": "1.0.0",
+  "description": "微信公众号历史文章批量下载工具，支持自动翻页、文章提取和Markdown保存",
+  "requires_api_key": false,
+  "dependencies": ["selenium", "requests", "playwright", "click", "rich", "tqdm", "pydantic", "structlog", "typing-extensions"]
+}
